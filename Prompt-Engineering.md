@@ -2,3 +2,4 @@
 * https://www.henrikkarlsson.xyz/p/gpt-3
 * https://github.com/kyegomez/tree-of-thoughts
   - Tree of Thoughts (ToT) is an all-new powerful and flexible algorithm that advances model reasoning by a whopping 70%.
+* https://console.anthropic.com/docs/prompt-design
