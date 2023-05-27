@@ -1,2 +1,4 @@
 * https://github.com/f/awesome-chatgpt-prompts/blob/main/prompts.csv
 * https://www.henrikkarlsson.xyz/p/gpt-3
+* https://github.com/kyegomez/tree-of-thoughts
+  - Tree of Thoughts (ToT) is an all-new powerful and flexible algorithm that advances model reasoning by a whopping 70%.
