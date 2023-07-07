@@ -1,5 +1,7 @@
-[llama.cpp](https://github.com/ggerganov/llama.cpp) makes running smaller, quantized LLMs locally very feasible on consumer hardware, especially Macbooks with Apple Silicon.
+AIPL currently requires [llama.cpp](https://github.com/ggerganov/llama.cpp) to do model inference.
 
-Besides that repo, the LocalLLaMa subreddit is helpful:
-- https://old.reddit.com/r/LocalLLaMA/comments/11o6o3f/how_to_install_llama_8bit_and_4bit/
-- https://old.reddit.com/r/LocalLLaMA/wiki/models
+The best place for finding models is the [Huggingface OpenLLM leaderboard](https://huggingface.co/spaces/HuggingFaceH4/open_llm_leaderboard).
+
+Other LLM comparison leaderboards:
+- [Stanford HELM](https://crfm.stanford.edu/helm/latest/?group=core_scenarios)
+- [Chatbot Arena](https://chat.lmsys.org/?leaderboard)
